@@ -1,6 +1,10 @@
 import pandas as pd
 from collections import defaultdict
 
+#Test Comments
+# This script validates neighbor relationships for eNB cells based on their locations and configurations.
+
+
 # Load input files
 details_df = pd.read_csv("enodeb_details.csv")
 neighbors_df = pd.read_csv("neighbor_relations.csv")
